@@ -1,0 +1,81 @@
+case,intent,email,fact_score,tone_score,conciseness
+0,Follow up after meeting,"Subject: Follow-up on Monday's Meeting
+
+Dear Team,
+
+I wanted to follow up on our meeting on Monday where we discussed the AI system. I am waiting for your feedback on the proposed implementation. 
+
+Best regards,
+[Your Name]",1.0,0.25,0.48
+1,Job application follow-up,"Subject: Following up on AI Engineer Application
+
+Dear Hiring Manager,
+
+I am writing to follow up on my application for the AI Engineer role, which I submitted last week. I am very interested in the position and would appreciate an update on the status of my application.
+
+Best regards,
+[Your Name]",0.6666666666666666,0.3333333333333333,0.5733333333333333
+2,Request deadline extension,"Subject: Urgent: Deadline Extension Request
+
+Dear Team,
+
+Due to a technical issue, we require an urgent deadline extension. With the current deadline set for tomorrow, we need additional time to resolve the issue. Please consider our request to avoid any delays.
+
+Best regards,
+[Sender]",0.5,0.25,0.5266666666666666
+3,Client proposal reminder,"Subject: Proposal Confirmation
+
+Dear Client,
+
+I am writing to follow up on the proposal we sent last week. We would appreciate it if you could confirm receipt and let us know your current status. 
+
+Best regards,
+[Your Name]",0.5,0.5,0.4866666666666667
+4,Team appreciation,"Subject: Appreciation for Team Effort
+
+Dear Team,
+
+I wanted to take a moment to express my heartfelt appreciation for your great teamwork on our recently completed project. Your collective efforts have been outstanding, and I'm grateful for the dedication and collaboration that made this project a success.
+
+Best regards,
+[Your Name]",1.0,0.0,0.5733333333333333
+5,Meeting reschedule,"Subject: Rescheduling Today's Meeting
+
+Dear Team,
+
+I need to reschedule our meeting today due to a conflict with another call. I apologize for the inconvenience and appreciate your flexibility.
+
+Best regards,
+[Your Name]",1.0,0.0,0.45333333333333337
+6,Request feedback,"Subject: Feedback Request on Submitted Report
+
+Dear Team,
+
+I have submitted the report and would appreciate your feedback. Please review the document and provide your input.
+
+Best regards,
+[Your Name]",0.5,0.5,0.43333333333333335
+7,Internship inquiry,"Subject: Internship Inquiry
+
+Dear Hiring Manager,
+
+I am writing to express my interest in an internship related to Artificial Intelligence. With strong skills in Python, I believe I can contribute to and learn from your team. I would appreciate the opportunity to discuss my qualifications further.
+
+Best regards,
+[Your Name]",0.5,0.5,0.5666666666666667
+8,Bug report,"Subject: Urgent: App Crash Issue
+
+Dear Team,
+
+The app is crashing upon login, requiring immediate attention. We need to resolve this issue promptly to minimize disruption.
+
+Best regards,
+Senior Corporate Communication Expert",0.5,0.25,0.44666666666666666
+9,Project kickoff email,"Subject: Project Kickoff
+
+Dear Team,
+
+Our project is scheduled to commence on Monday. With the team now assigned, we are ready to move forward. I will provide further details and outline the next steps on Monday.
+
+Best regards,
+[Your Name]",0.5,0.25,0.5

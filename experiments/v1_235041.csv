@@ -1,0 +1,172 @@
+case,intent,email,fact_score,tone_score,conciseness
+0,Follow up after meeting,"Subject: Follow-up on Monday's Meeting - AI System Discussion
+
+Dear [Recipient's Name],
+
+I hope this email finds you well. I wanted to follow up on our meeting on Monday, where we had the opportunity to discuss the AI system in detail. I appreciated the time you took to meet with me and share your insights on the potential applications and benefits of the system.
+
+As we discussed during the meeting, I am eager to hear your thoughts and feedback on the AI system. Your input is invaluable in helping us move forward with the project, and I am looking forward to receiving your comments and suggestions.
+
+If you have had a chance to review the information we discussed on Monday, please let me know if you have any questions or concerns. I am more than happy to address them and provide any additional information you may need.
+
+Please do not hesitate to contact me if you require any further clarification or would like to schedule another meeting to discuss the project in more detail. I am committed to ensuring that we are aligned and working towards the same goals.
+
+Thank you again for your time and consideration. I look forward to hearing from you soon.
+
+Best regards,
+
+[Your Name]",0.6666666666666666,0.75,0.3733333333333333
+1,Job application follow-up,"Subject: Following up on my application for AI Engineer position
+
+Dear Hiring Manager,
+
+I hope this email finds you well. I am writing to express my continued interest in the AI Engineer position that I applied for last week. I wanted to follow up on the status of my application and express my enthusiasm for the role.
+
+I was particularly drawn to this opportunity because of the company's innovative approach to AI and the potential to contribute to cutting-edge projects. As someone who is passionate about AI and machine learning, I believe I would be a great fit for your team.
+
+If there is any additional information I can provide or if you would like to schedule an interview, please let me know. I would be more than happy to accommodate your schedule.
+
+Thank you for considering my application. I look forward to hearing from you soon.
+
+Best regards,
+[Your Name]",0.6666666666666666,0.6666666666666666,0.76
+2,Request deadline extension,"Subject: Urgent: Request for Deadline Extension
+
+Dear [Recipient's Name],
+
+I am writing to request an urgent extension on the deadline for [Project/Task Name], which is currently set for tomorrow. Unfortunately, I am facing a technical issue that is hindering my ability to complete the task on time.
+
+Despite my best efforts to resolve the issue, I require some additional time to troubleshoot and complete the task to the best of my abilities. I am confident that with a short extension, I will be able to deliver the high-quality results that you expect from me.
+
+I would greatly appreciate an extension of [Specific Number] of days to allow myself sufficient time to overcome the technical difficulties and complete the task. I am available to discuss this further and provide any necessary updates on my progress.
+
+Please let me know if this is feasible, and I thank you in advance for considering my request.
+
+Best regards,
+[Your Name]",1.0,0.25,0.7266666666666667
+3,Client proposal reminder,"Subject: Follow-up on Client Proposal Submission
+
+Dear [Client's Name],
+
+I hope this email finds you well. I am writing to follow up on the proposal that our team submitted to you last week, as per our previous discussions. The proposal outlined the scope of work, timelines, and costs associated with the project, and we believe it aligns with your requirements and expectations.
+
+As we approach the deadline for your decision, we would like to confirm whether you have had a chance to review the proposal and if you require any additional information from our end. We understand that your time is valuable, and we want to ensure that we provide you with all the necessary details to make an informed decision.
+
+Could you please let us know if you have any questions or concerns regarding the proposal? We would be more than happy to address them and provide any clarification needed. We are eager to move forward with the project and are confident that our team can deliver high-quality results.
+
+If you could kindly confirm receipt of the proposal and indicate your current status, we would appreciate it. This will enable us to plan and allocate resources accordingly.
+
+Please do not hesitate to contact me directly if you require any assistance or have any questions. I look forward to hearing from you soon.
+
+Thank you for considering our proposal, and we look forward to the opportunity to work with you.
+
+Best regards,
+
+[Your Name]
+[Your Title]
+[Your Company]
+[Contact Information]",0.0,0.75,0.09999999999999998
+4,Team appreciation,"Subject: A Heartfelt Thank You to an Amazing Team
+
+Dear Team,
+
+I wanted to take a moment to express my sincerest gratitude and appreciation to each and every one of you for your outstanding efforts in completing our recent project. It's not often that we get to work on something as challenging and rewarding as this, and I'm thrilled to say that we've not only met but exceeded our goals.
+
+As I reflect on the journey we've been on, I'm reminded of the incredible teamwork that has been the driving force behind our success. Your collective dedication, expertise, and passion have been truly inspiring, and I feel privileged to be a part of such a talented and collaborative group.
+
+From the early morning meetings to the late-night work sessions, you've all shown a level of commitment and perseverance that's been remarkable. Your willingness to support one another, share ideas, and learn from each other's strengths has created a truly positive and productive work environment.
+
+I know that we've faced our fair share of obstacles and setbacks along the way, but your resilience and adaptability have been impressive. You've demonstrated that even in the face of adversity, we can come together as a team and achieve great things.
+
+As we celebrate the completion of this project, I want to acknowledge the individual contributions that have made it possible. Whether you've been working behind the scenes or taking a lead role, your hard work and expertise have been invaluable.
+
+Please know that your efforts have not gone unnoticed, and I'm deeply grateful for the opportunity to work alongside such a talented and driven team. You've made a significant impact, not only on our organization but also on each other, and I'm so proud of what we've achieved together.
+
+Thank you again for your exceptional teamwork, dedication, and commitment to excellence. I'm honored to be a part of this team and look forward to our next challenge together.
+
+Best regards,
+
+[Your Name]",0.5,0.5,0.0
+5,Meeting reschedule,"Subject: Rescheduling of Today's Meeting
+
+Dear [Recipient's Name],
+
+I hope this email finds you well. I am writing to request a rescheduling of our meeting that is currently set for today. Unfortunately, I have an unexpected conflict with another call that I need to attend to at the same time as our meeting.
+
+I apologize for any inconvenience this may cause and would like to schedule an alternative time that suits you. Would it be possible to reschedule for [propose a specific date and time or ask for their availability]?
+
+Please let me know your availability, and I will do my best to accommodate it. I appreciate your understanding and look forward to hearing back from you soon.
+
+Thank you for your time and cooperation.
+
+Best regards,
+[Your Name]",1.0,0.6666666666666666,1.0
+6,Request feedback,"Subject: Request for Feedback on Recently Submitted Report
+
+Dear [Recipient's Name],
+
+I hope this email finds you well. I am writing to request your feedback on the report I submitted on [Date of Submission]. The report, titled [Report Title], was prepared in accordance with our previous discussions and outlines [briefly mention the main points of the report].
+
+I would greatly appreciate it if you could take the time to review the report and provide me with your thoughts and feedback. Your input is invaluable in helping me refine and improve the quality of my work. Specifically, I would like to hear your comments on [mention any specific areas you would like feedback on].
+
+Your feedback will play a significant role in shaping the final version of the report, and I am eager to hear your suggestions and recommendations. If you have any questions or require any additional information, please do not hesitate to reach out to me.
+
+Thank you in advance for your time and consideration. I look forward to hearing your thoughts and feedback soon.
+
+Best regards,
+
+[Your Name]",0.5,0.75,0.5666666666666667
+7,Internship enquiry,"Subject: Expressed Interest in AI Internship Opportunity
+
+Dear Hiring Manager,
+
+I am writing to express my interest in potential internship opportunities within your organization, specifically in the field of Artificial Intelligence (AI). As a highly motivated and enthusiastic individual with a strong foundation in programming, I am confident that I would be an excellent fit for your team.
+
+With a solid background in Python programming, I possess a unique combination of technical skills and passion for AI that would enable me to make a valuable contribution to your organization. Throughout my academic and personal projects, I have developed a strong proficiency in Python, which I believe would be a significant asset in an AI-focused internship.
+
+I am particularly drawn to this field because of its potential to drive innovation and transform industries. I am excited about the prospect of working with a talented team of professionals who share my passion for AI and are dedicated to pushing the boundaries of what is possible.
+
+I would be thrilled to discuss my application and how my skills align with your organization's goals. Please find attached my resume, which provides a detailed overview of my academic background, technical skills, and relevant experience.
+
+Thank you for considering my interest in an AI internship. I look forward to the opportunity to discuss this further and explore how I can contribute to your team.
+
+Sincerely,
+
+[Your Name]",1.0,0.25,0.22666666666666668
+8,Bug report,"Subject: Urgent: App Crashing on Login
+
+Dear Development Team,
+
+I am writing to report a critical issue with the application that requires immediate attention. The app is consistently crashing when attempting to log in, resulting in a poor user experience and potential data loss.
+
+The issue occurs every time a user tries to log in, and it is not specific to any particular account or device. The app crashes instantly, without any error message or warning, making it difficult to diagnose the root cause.
+
+I urge you to investigate this matter urgently and provide a fix as soon as possible. The app's stability and functionality are crucial to our operations, and this issue is causing significant disruptions.
+
+Please let me know if you need any additional information or assistance to resolve this issue. I appreciate your prompt attention to this matter, and I look forward to hearing from you soon.
+
+Best regards,
+[Your Name]",1.0,0.5,0.74
+9,Project kickoff email,"Subject: Project Kickoff: Introduction and Next Steps
+
+Dear Team,
+
+I am excited to announce that our new project is scheduled to commence on Monday. As we prepare to embark on this initiative, I would like to take a moment to introduce the team and outline the next steps.
+
+The project team has been assigned, and I am confident that together, we possess the skills and expertise necessary to deliver a successful outcome. I have included a list of team members below for your reference:
+
+[Insert team members' names and roles]
+
+As we begin on Monday, our primary objective will be to review the project scope, discuss expectations, and establish a clear understanding of our goals and timelines. I encourage each of you to come prepared with any questions or concerns you may have, as well as your ideas and suggestions for the project.
+
+In the coming days, I will be sharing additional information, including the project schedule, milestones, and key performance indicators. If you have any immediate questions or would like to discuss any aspect of the project, please do not hesitate to reach out to me directly.
+
+I am looking forward to working with each of you and am excited about the opportunities that this project presents. If you have any conflicts or concerns regarding the project start date, please notify me as soon as possible so that we can address them promptly.
+
+Thank you for your dedication and commitment to this project. I am confident that together, we will achieve great results.
+
+Best regards,
+
+[Your Name]
+[Your Title]
+[Company Name]",0.5,0.5,0.020000000000000018

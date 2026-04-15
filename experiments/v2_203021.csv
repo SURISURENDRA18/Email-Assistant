@@ -1,0 +1,82 @@
+case,intent,email,fact_score,tone_score,conciseness
+0,Follow up after meeting,"Subject: Follow-up: AI System Discussion
+
+Dear [Recipient Name],
+
+I hope your week is off to a productive start.
+
+I am writing to follow up on our meeting this past Monday, where we discussed the integration of the new AI system. It was a pleasure exploring how this technology can optimize your current workflows and drive operational efficiency.
+
+As agreed, we are looking forward to receiving your feedback regarding the proposed implementation strategy and the technical requirements we outlined. Your input is vital to ensure the solution is fully aligned with your strategic goals before we proceed to the next phase of the project.
+
+Should you require any further clarification or additional documentation to assist in your review, please do not hesitate to reach out. I look forward to your thoughts and to advancing our collaboration.
+
+Best regards,
+
+[Your Name]
+[Your Title]",0.0,0.3333333333333333,1.0
+1,Job application follow-up,"Subject: Follow-up: AI Engineer Application - [Your Full Name]
+
+Dear [Hiring Manager Name],
+
+I hope this email finds you well.
+
+I am writing to briefly follow up on the application I submitted last week for the AI Engineer position. Having followed [Company Name]’s recent advancements in the field, I remain very interested in this opportunity and am eager to contribute to your team's innovative objectives.
+
+I understand that the review process takes time; however, I wanted to reiterate my enthusiasm and confirm my continued interest in the role. Given my technical background and passion for artificial intelligence, I am confident that my skills align well with the requirements of your engineering department.
+
+Could you please provide a brief update on the status of my application or the anticipated timeline for the next steps?
+
+Thank you for your time and consideration. I look forward to hearing from you.
+
+Best regards,
+
+[Your Name]
+[Your Phone Number]
+[Your LinkedIn Profile]",0.0,1.0,0.6347826086956522
+2,Request deadline extension,"Subject: URGENT: Extension Request - [Project Name] Deliverable
+
+Dear [Name],
+
+I am writing to formally request an urgent extension for the [Project Name] submission, which is currently due tomorrow.
+
+Unfortunately, we have encountered a critical technical issue that is obstructing our final production phase. Our engineering team is currently treating this as a top priority; however, this unforeseen complication prevents us from meeting the original timeline without compromising the integrity of the final output. 
+
+I sincerely apologize for the timing of this request. To ensure we provide a complete and accurate deliverable, I propose a revised deadline of [New Date/Time]. This adjustment will allow us the necessary window to resolve the technical error and perform essential quality checks.
+
+Please let me know if this revised schedule is acceptable, or if you would like to discuss a modified delivery plan immediately.
+
+Best regards,
+
+[Your Name]
+[Your Title]",0.0,0.6666666666666666,1.0
+3,Client proposal reminder,"Subject: Follow-up: Project Proposal for [Client Name]
+
+Dear [Client Name],
+
+I trust this email finds you well.
+
+I am writing to follow up on the formal proposal submitted for your review last week regarding our proposed collaboration. As we look toward finalizing our schedule for the upcoming quarter, we would appreciate receiving your confirmation or any feedback you may have concerning the outlined scope of work and terms.
+
+Securing your approval at this stage will ensure that we can allocate the necessary resources to commence the engagement according to your preferred timeline. Should you require any further clarification or wish to discuss specific adjustments to the document, I am available for a brief call at your earliest convenience.
+
+Thank you for your time and consideration. I look forward to your response and the possibility of working together.
+
+Best regards,
+
+[Your Name]
+[Your Title]",0.0,0.6666666666666666,1.0
+4,Team appreciation,"Subject: Thank you: Successful completion of [Project Name]
+
+Hi Team,
+
+I am writing to express my sincere gratitude as we officially mark the completion of [Project Name]. Reaching this milestone is a direct result of your collective dedication and the exceptional teamwork you demonstrated throughout every phase.
+
+I truly understand the intensity of the past few weeks and the personal sacrifices many of you made to ensure our success. Please know that your hard work and late nights did not go unnoticed. Watching how you supported one another through complex challenges was truly inspiring; it is that collaborative, empathetic spirit that defines our team’s culture.
+
+Please take some well-deserved time to recharge. I am incredibly proud of what we have achieved together and feel privileged to lead such a resilient and talented group.
+
+Best regards,
+
+[Your Name]
+[Your Title]",0.0,0.6666666666666666,1.0

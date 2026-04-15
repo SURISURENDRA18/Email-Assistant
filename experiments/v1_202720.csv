@@ -1,0 +1,186 @@
+case,intent,email,fact_score,tone_score,conciseness
+0,Follow up after meeting,"Subject: Follow-up: AI system discussion / Meeting on Monday
+
+Dear [Recipient Name],
+
+It was a pleasure meeting with you this past Monday to discuss our AI system. I enjoyed our conversation and appreciated the opportunity to learn more about your current needs and goals.
+
+I am writing to follow up and see if you have had a chance to review the details we discussed. I look forward to hearing your feedback and am happy to answer any further questions you may have as you consider the next steps.
+
+Please let me know if there is any additional information I can provide. I look forward to hearing from you soon.
+
+Best regards,
+
+[Your Name]
+[Your Job Title]
+[Your Phone Number]
+[Your LinkedIn Profile/Website]",0.0,0.3333333333333333,1.0
+1,Job application follow-up,"Subject: Follow-up: AI Engineer Application - [Your Full Name]
+
+Dear [Hiring Manager Name or Hiring Team],
+
+I hope this email finds you well.
+
+I am writing to briefly follow up on the application I submitted last week for the AI Engineer position. 
+
+I remain very interested in this opportunity and the innovative work [Company Name] is doing in the field of artificial intelligence. Given my background in [mention a specific skill like machine learning/NLP/computer vision], I am eager to contribute to your team and would welcome the chance to discuss how my skills align with your current goals.
+
+Please let me know if there is any additional information or documentation I can provide to assist in the review process. Thank you for your time and for considering my application.
+
+I look forward to hearing from you.
+
+Best regards,
+
+[Your Full Name]
+[Your Phone Number]
+[Link to Portfolio/GitHub/LinkedIn]",0.0,1.0,1.0
+2,Request deadline extension,"Subject: URGENT: Extension Request - [Project Name/Task] - Due [Date]
+
+Dear [Name of Manager or Client],
+
+I am writing to formally request a brief extension on the deadline for [Project Name], which is currently set for tomorrow, [Date].
+
+Unfortunately, I have encountered an unexpected technical issue with [mention specific tool, e.g., the server / the software integration] that is currently preventing me from completing the final stages of the project. I am working closely with [IT/the support team] to resolve this as quickly as possible.
+
+Despite this setback, I have already completed [mention percentage or specific sections, e.g., the data analysis and draft report]. To ensure the final output meets our quality standards and is fully functional, I would like to request an extension until [Proposed New Date and Time].
+
+I apologize for the short notice and any inconvenience this may cause. Please let me know if this revised timeline is acceptable, or if you would like me to share the work completed thus far.
+
+Thank you for your understanding.
+
+Best regards,
+
+[Your Name]
+[Your Phone Number]",0.0,0.3333333333333333,0.4608695652173913
+3,Client proposal reminder,"Subject: Follow-up: Proposal for [Project Name/Services]
+
+Dear [Client Name],
+
+I hope this email finds you well.
+
+I am writing to follow up on the proposal I submitted last week regarding [Project Name/Services]. I wanted to ensure that the document reached you safely and see if you have had an opportunity to review the details.
+
+We are very much looking forward to the possibility of working together, and I would appreciate it if you could provide a brief update or confirmation regarding the next steps.
+
+If you have any questions or require any further information to assist in your review, please do not hesitate to reach out. I am also available for a brief call if you would like to discuss any specific points in more detail.
+
+Thank you for your time and consideration. I look forward to hearing from you.
+
+Best regards,
+
+[Your Name]
+[Your Title]
+[Your Company]
+[Your Phone Number]",0.0,0.6666666666666666,0.6869565217391305
+4,Team appreciation,"Subject: Thank you: Our success on [Project Name]
+
+Hi Team,
+
+Now that we have officially crossed the finish line on [Project Name], I wanted to take a moment to pause and express my sincere gratitude to each of you.
+
+I know how much heart and hard work went into this project. There were undoubtedly long hours and complex challenges along the way, and I am deeply mindful of the energy and personal time you invested to get us to this point. 
+
+What impressed me most wasn't just the final result, but the way you supported one another throughout the process. Seeing the seamless teamwork and the way everyone stepped up to help their colleagues was truly inspiring. We succeeded because of your collaborative spirit and your commitment to one another.
+
+Please take some time over the next few days to recharge and celebrate this win. You have more than earned it.
+
+I am incredibly proud to work with such a dedicated group. Thank you for everything.
+
+Best regards,
+
+[Your Name]
+[Your Title]",0.0,0.3333333333333333,0.5043478260869565
+5,Meeting reschedule,"Subject: Rescheduling our meeting today - [Meeting Title/Project Name]
+
+Dear [Recipient Name],
+
+I am writing to sincerely apologize, but I need to request a reschedule for our meeting scheduled for later today. An urgent conflict has arisen with another call that I am required to attend.
+
+I am very sorry for any inconvenience this late change may cause. Would any of the following times work for us to reconnect?
+
+*   [Day, Date] at [Time]
+*   [Day, Date] at [Time]
+*   [Day, Date] at [Time]
+
+Alternatively, please let me know a time that works best for your schedule, and I will do my best to make it work.
+
+Thank you for your understanding.
+
+Best regards,
+
+[Your Name]
+[Your Phone Number/Contact Info]",0.0,1.0,1.0
+6,Request feedback,"Subject: Feedback Request: [Name of Report]
+
+Dear [Recipient Name],
+
+I hope you are having a productive week.
+
+I am writing to follow up on the [Name of Report] that I submitted on [Date]. When you have a moment, I would greatly appreciate your feedback on the content and findings presented.
+
+Your insights are valuable to ensuring the report meets our objectives, and I want to make sure I’ve addressed all key areas before we move to the next stage. Please let me know if there are any specific sections you would like me to revise or expand upon.
+
+If it is more convenient, I am happy to schedule a brief meeting to discuss your thoughts in person.
+
+Thank you for your time and guidance.
+
+Best regards,
+
+[Your Name]
+[Your Job Title]",0.0,0.6666666666666666,1.0
+7,Internship inquiry,"Subject: Inquiry: AI Internship Opportunity - [Your Full Name]
+
+Dear [Hiring Manager Name or ""AI Hiring Team""],
+
+I am writing to express my strong interest in a potential internship opportunity within the Artificial Intelligence department at [Company Name]. As a [Current Year/Student] at [Your University] studying [Your Major], I have been following [Company Name]’s work in [mention a specific company project or field, e.g., computer vision/NLP], and I am eager to contribute to your team’s innovation.
+
+I have developed a robust technical foundation with a primary focus on Python. My experience includes [mention 1-2 specific Python applications, e.g., building machine learning models using Scikit-learn, data manipulation with Pandas, or developing neural networks in TensorFlow/PyTorch]. I am particularly passionate about AI because of its potential to [mention a specific interest, e.g., automate complex tasks/enhance data-driven decision-making], and I am eager to apply my coding skills to real-world challenges.
+
+I have attached my resume and a link to my [GitHub/Portfolio] for your review. I would welcome the opportunity to discuss how my background in Python and my dedication to the field of AI could benefit [Company Name] during an internship.
+
+Thank you for your time and consideration. I look forward to hearing from you.
+
+Sincerely,
+
+[Your Full Name]
+[Your Phone Number]
+[Link to LinkedIn Profile]",0.0,0.3333333333333333,0.14782608695652177
+8,Bug report,"Subject: URGENT: App crashing immediately upon login
+
+Dear [Support Team/Technical Contact Name],
+
+I am writing to report a critical issue regarding the [App Name] application. 
+
+Currently, the app crashes every time I attempt to log in. The crash occurs immediately after entering my credentials, preventing me from accessing my account and performing any tasks.
+
+Since this issue is a complete blocker and is halting my workflow, I would appreciate it if your team could investigate this as a priority. 
+
+Please let me know if you need any additional information, such as my device specifications, OS version, or account details, to help resolve this quickly.
+
+I look forward to your prompt response.
+
+Best regards,
+
+[Your Name]
+[Your Phone Number/Account ID]",0.0,0.6666666666666666,1.0
+9,Project kickoff email,"Subject: Kickoff Announcement: [Project Name] – Commencing Monday, [Date]
+
+Dear Team,
+
+I am pleased to announce that **[Project Name]** is officially scheduled to begin this coming Monday, [Date]. 
+
+The project team has been finalized and assigned. We have selected a talented group with the specific expertise required to meet our objectives, and I am confident in our collective ability to deliver a successful outcome. 
+
+**Next Steps:**
+*   **Kickoff Meeting:** I will be sending a calendar invitation shortly for our formal kickoff meeting to discuss the project roadmap, individual roles, and immediate milestones.
+*   **Documentation:** Please keep an eye out for an invite to the project folder, where you can review the initial project scope and timeline.
+
+We have an exciting challenge ahead of us, and I look forward to collaborating with each of you to bring this project to fruition. 
+
+Should you have any immediate questions before Monday, please feel free to reach out.
+
+Best regards,
+
+[Your Name]
+[Your Title]
+[Your Phone Number/Contact Info]",0.0,0.3333333333333333,0.5739130434782609

@@ -1,0 +1,81 @@
+case,intent,email,fact_score,tone_score,conciseness
+0,Follow up after meeting,"Subject: Next Steps on AI System
+
+Dear John,
+
+I wanted to follow up on our meeting on Monday where we discussed the implementation of the AI system. It was great to explore the possibilities and address your questions. I'm now waiting to hear your feedback on the proposed plan. If you have any further thoughts or concerns, please don't hesitate to reach out.
+
+Best regards,
+Emily",0.6666666666666666,0.25,0.6733333333333333
+1,Job application follow-up,"Subject: Following up on AI Engineer Application
+
+Dear Hiring Manager,
+
+I hope you're doing well. I wanted to follow up on my application for the AI Engineer role that I submitted last week. I'm still very interested in the opportunity and believe my skills would be a great fit. If there's any update on the status, I'd appreciate hearing from you.
+
+Best regards,
+[Your Name]",0.6666666666666666,0.0,0.6666666666666667
+2,Request deadline extension,"Subject: Urgent: Deadline Extension Request
+
+Dear Team,
+
+I'm reaching out as we're facing a technical issue that's impacting our project. With the deadline set for tomorrow, I'm concerned we won't be able to meet it. I'd like to request a deadline extension to ensure we can deliver quality work. Please let me know if this is feasible.
+
+Best regards,
+[Your Name]",1.0,0.25,0.64
+3,Client proposal reminder,"Subject: Following up on Proposal
+
+Dear Client,
+
+I wanted to follow up on the proposal we sent over last week. We believe our solution aligns with your needs and would appreciate the opportunity to discuss it further. Could you please confirm receipt and let us know if you require any additional information?
+
+Best regards,
+[Your Name]",0.5,0.5,0.6066666666666667
+4,Team appreciation,"Subject: Appreciation for a Job Well Done
+
+Dear Team,
+
+I wanted to take a moment to express my sincere gratitude for your outstanding effort on our recently completed project. Your great teamwork and dedication were instrumental in its success. I'm truly proud of what we've achieved together.
+
+Best regards,
+[Your Name]",1.0,0.0,0.5733333333333333
+5,Meeting reschedule,"Subject: Rescheduling Today's Meeting
+
+Dear John,
+
+I hope you're doing well. Unfortunately, I have a conflicting call that's come up and I need to reschedule our meeting that's set for today. Would it be possible to schedule an alternative time that suits you? I apologize for any inconvenience this may cause and appreciate your flexibility.
+
+Best regards,
+Emily",0.5,0.0,0.62
+6,Request feedback,"Subject: Feedback on Recent Report
+
+Dear John,
+
+I recently submitted a report and would appreciate your feedback on the content and findings. Your input will help me refine the document and ensure it meets our team's needs. If you have any questions or comments, please don't hesitate to reach out.
+
+Best regards,
+Emily",1.0,0.5,0.5866666666666667
+7,Internship enquiry,"Subject: Expressed Interest in AI Internship
+
+Dear Hiring Manager,
+
+I am reaching out to express my interest in an internship related to Artificial Intelligence. With strong skills in Python, I believe I can make a valuable contribution to your team. I would appreciate the opportunity to discuss how my skills align with your organization's goals.
+
+Best regards,
+Emily Chen",0.5,0.5,0.6266666666666667
+8,Bug report,"Subject: Urgent: App Login Issue
+
+Dear Support Team,
+
+We're experiencing a critical issue with the app crashing upon login. This is causing significant disruption to our users. I've confirmed that the crash occurs consistently when attempting to log in. I'd appreciate it if you could look into this matter urgently and provide a resolution as soon as possible.
+
+Best regards,
+Emily Chen",1.0,0.5,0.6466666666666667
+9,Project kickoff email,"Subject: Project Kickoff
+
+Dear Team,
+
+I'm excited to announce that our project will officially start on Monday. As discussed, the team has been assigned and is ready to begin work. If you have any questions or concerns, please don't hesitate to reach out. I'm looking forward to seeing our progress and working together to achieve our goals.
+
+Best regards,
+[Your Name]",0.5,0.25,0.64
